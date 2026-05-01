@@ -32,7 +32,7 @@ The pipeline processes historical Amazon product reviews (2015 onwards) and gene
 
 Archiecture will be:
 
-![archietcture](./etl-orchestration.drawio.png)
+![archietcture](./img/etl-orchestration.drawio.png)
 
 ## 📁 Project Structure
 
